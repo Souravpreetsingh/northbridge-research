@@ -137,8 +137,9 @@ Applied to every `/api/admin/*` endpoint.
 
 `isSameOrigin(request)` in `lib/auth/api.ts`:
 
-- If an `Origin` header is present, compares `new URL(origin).origin` with `request.nextUrl.origin`.
-- Otherwise falls back to the `Referer` header.
+- If an `Origin` header is present, compares `new URL(origin).origin` with the request's allowed origins.
+- Allowed origins are `request.nextUrl.origin` plus the browser-facing `Host` header combined with `x-forwarded-proto` (or the request protocol). This prevents false `403 FORBIDDEN` responses when a reverse proxy exposes an internal host to the framework.
+- Otherwise falls back to the `Referer` header using the same comparison.
 - Returns `true` when neither header exists, intentionally allowing non-browser clients.
 
 Applied only to:

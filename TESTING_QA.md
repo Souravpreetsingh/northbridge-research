@@ -191,7 +191,7 @@ Expected `200` with `{ "success": true, "id": "<uuid>" }`.
 5. Open `/admin/me` equivalent via `GET /api/admin/me`: returns admin identity/role.
 6. Open dashboard: counts and recent items render.
 7. Open each list and detail page: submitted QA records are visible.
-8. On a quote detail page, click **Accept for next steps**: status becomes `IN_REVIEW`, the button shows **Accepted**, and the page refreshes.
+8. On a quote detail page hosted on the public custom domain, click **Accept for next steps**: status becomes `IN_REVIEW`, the button shows **Accepted**, and the page refreshes. This also confirms the same-origin check accepts the browser-facing `Host` behind a reverse proxy.
 9. Change a quote status via the dropdown: PATCH succeeds and badge/list updates.
 10. Revert QA data to avoid polluting production records.
 11. Log out: cookie cleared; protected pages redirect; APIs return `401`.
