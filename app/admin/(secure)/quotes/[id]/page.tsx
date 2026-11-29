@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { getQuoteRequest } from "@/lib/db/quote-store";
 import { QUOTE_STATUSES } from "@/lib/validation/quote";
+import { AcceptQuoteButton } from "@/components/admin/AcceptQuoteButton";
 import { StatusBadge } from "@/components/admin/StatusBadge";
 import { StatusSelect } from "@/components/admin/StatusSelect";
 import { formatDateTime } from "@/lib/design/format";
@@ -48,6 +49,7 @@ export default async function AdminQuoteDetailPage({ params }: { params: Promise
           {quote.reference}
         </h1>
         <StatusSelect id={quote.id} status={quote.status} options={QUOTE_STATUSES} endpoint="/api/admin/quotes" />
+        <AcceptQuoteButton id={quote.id} status={quote.status} />
       </header>
 
       <div className="space-y-space-xl rounded-xl bg-surface-container p-space-lg md:p-space-xl">

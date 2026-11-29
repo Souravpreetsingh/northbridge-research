@@ -13,6 +13,13 @@ const CHANNELS: { icon: IconName; label: string; value: string; note: string; hr
   },
   {
     icon: "mail",
+    label: "Quote Desk",
+    value: SITE.quoteEmail,
+    href: `mailto:${SITE.quoteEmail}?subject=Quote%20request`,
+    note: "Direct inbox for new quote requests and project briefs",
+  },
+  {
+    icon: "mail",
     label: "Secondary Mail",
     value: SITE.secondaryEmail,
     href: `mailto:${SITE.secondaryEmail}`,

@@ -22,6 +22,8 @@ export const SITE = {
   /** Official contact channels - single source of truth for the whole site. */
   email: "info@freelancersbix.com",
   secondaryEmail: "freelancersbix@gmail.com",
+  /** Direct inbox for new quote requests; also the default notification recipient. */
+  quoteEmail: "databasefreelancers01@gmail.com",
   phone: "+91 9815922206",
   /** Dial target for the official phone (no spaces in tel: values). */
   phoneHref: "tel:+919815922206",

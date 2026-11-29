@@ -53,11 +53,13 @@ static pages build without any environment variables.
 None are required for the site to render. Configure in **Project → Settings →
 Environment Variables** only if you want the behavior below:
 
-| Variable               | If unset                                                                                           | If set                                                                       |
-| ---------------------- | -------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
-| `NEXT_PUBLIC_SITE_URL` | Canonicals/sitemap/OG use `https://freelancersbix.com` (the intended production origin)            | Canonicals/sitemap/OG use the provided origin, e.g. the Vercel preview URL   |
-| `DATABASE_URL`         | `POST /api/quote` returns `503 SERVER_ERROR` — the designed, honest behavior (no fake persistence) | Quote submissions persist (run `db/schema.sql` on the target Postgres first) |
-| `RESEND_API_KEY`       | Quote email notifications skipped (no-op hook)                                                     | Reserved for a future notifications phase                                    |
+| Variable                   | If unset                                                                                           | If set                                                                       |
+| -------------------------- | -------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
+| `NEXT_PUBLIC_SITE_URL`     | Canonicals/sitemap/OG use `https://freelancersbix.com` (the intended production origin)            | Canonicals/sitemap/OG use the provided origin, e.g. the Vercel preview URL   |
+| `DATABASE_URL`             | `POST /api/quote` returns `503 SERVER_ERROR` — the designed, honest behavior (no fake persistence) | Quote submissions persist (run `db/schema.sql` on the target Postgres first) |
+| `RESEND_API_KEY`           | Quote email notifications skipped; a skip line is logged                                           | New quotes are emailed via Resend to `QUOTE_NOTIFICATION_EMAIL`              |
+| `EMAIL_FROM`               | Defaults to `FreelancersBix <onboarding@resend.dev>` (test-only)                                   | Uses the verified sender address you provide                                 |
+| `QUOTE_NOTIFICATION_EMAIL` | Defaults to `databasefreelancers01@gmail.com`                                                      | New quotes are sent to the address you provide                               |
 
 Values must be placeholders/documented; never commit real credentials.
 
