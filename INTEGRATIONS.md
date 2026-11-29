@@ -116,23 +116,33 @@ Known issue: one rule links to `/foreign-accounting`; the canonical route is `/s
 ### Source
 
 - `lib/notifications/quote-notify.ts`
+- `app/api/quote/route.ts`
+- `app/api/admin/quotes/route.ts`
 - `.env.example`
 
 ### Actual behavior
 
-`notifyNewQuote()` is config-gated:
+Both `notifyNewQuote()` and `notifyQuoteStatusChange()` are config-gated:
 
-- Without `RESEND_API_KEY`, it logs a skip and sends nothing:
+- Without `RESEND_API_KEY`, they log a skip and send nothing:
 
   ```text
   [quote.notify] notification skipped - no email provider configured (reference=...)
+  [quote.status.notify] notification skipped - no email provider configured (reference=...)
   ```
 
-- With `RESEND_API_KEY`, it POSTs to Resend after the quote is stored.
-- Recipient: `QUOTE_NOTIFICATION_EMAIL`, defaulting to `databasefreelancers01@gmail.com`.
+- With `RESEND_API_KEY`, they POST to Resend through `fetch` against the REST API.
+
+| Event                 | Recipient  | `reply_to` | Trigger                         |
+| --------------------- | ---------- | ---------- | ------------------------------- |
+| New quote stored      | Quote desk | Submitter  | `POST /api/quote` succeeds      |
+| Quote accepted        | Submitter  | Quote desk | Status changes into `IN_REVIEW` |
+| Quote rejected/closed | Submitter  | Quote desk | Status changes into `CANCELLED` |
+
+- Quote desk recipient: `QUOTE_NOTIFICATION_EMAIL`, defaulting to `databasefreelancers01@gmail.com`.
 - Sender: `EMAIL_FROM`, defaulting to `FreelancersBix <onboarding@resend.dev>` for testing. Use a verified domain in production.
-- The submitter’s email is passed as `reply_to`, so the admin can reply directly.
-- Delivery failure is logged only; it never fails the public quote request because the record is already persisted.
+- No email is sent when the status is unchanged or changes to another status.
+- Delivery failure is logged only; it never fails the public quote request or the admin PATCH because the database write has already succeeded.
 
 No Resend npm package is installed; the integration uses `fetch` against the Resend REST API.
 

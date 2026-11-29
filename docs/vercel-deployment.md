@@ -57,7 +57,7 @@ Environment Variables** only if you want the behavior below:
 | -------------------------- | -------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
 | `NEXT_PUBLIC_SITE_URL`     | Canonicals/sitemap/OG use `https://freelancersbix.com` (the intended production origin)            | Canonicals/sitemap/OG use the provided origin, e.g. the Vercel preview URL   |
 | `DATABASE_URL`             | `POST /api/quote` returns `503 SERVER_ERROR` — the designed, honest behavior (no fake persistence) | Quote submissions persist (run `db/schema.sql` on the target Postgres first) |
-| `RESEND_API_KEY`           | Quote email notifications skipped; a skip line is logged                                           | New quotes are emailed via Resend to `QUOTE_NOTIFICATION_EMAIL`              |
+| `RESEND_API_KEY`           | Quote email notifications skipped; skip lines are logged                                           | New quotes to quote desk; accepted/rejected quotes to submitter via Resend   |
 | `EMAIL_FROM`               | Defaults to `FreelancersBix <onboarding@resend.dev>` (test-only)                                   | Uses the verified sender address you provide                                 |
 | `QUOTE_NOTIFICATION_EMAIL` | Defaults to `databasefreelancers01@gmail.com`                                                      | New quotes are sent to the address you provide                               |
 

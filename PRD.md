@@ -37,7 +37,7 @@ The implementation is a Next.js App Router application. Next.js route handlers u
 - Rule-based client-side chat widget using approved site copy and real internal links.
 - PostgreSQL storage for quotes, contacts, career applications, admins, and sessions.
 - Admin login, session handling, dashboard, list/detail views, status updates, and a dedicated “Accept for next steps” action on quote details.
-- Config-gated Resend email notification for new quotes to the direct quote desk inbox.
+- Config-gated Resend email notifications: new quotes to the direct quote desk, and accepted/rejected status changes to the original submitter.
 - Security headers, CSP, rate limiting, password hashing, and HTTP-only session cookies.
 - Google Analytics 4 integration gated by `NEXT_PUBLIC_GA_ID`.
 - Robots, sitemap, Open Graph, Twitter card, Organization, WebSite, breadcrumb, and FAQ structured data.
@@ -164,7 +164,7 @@ Recommended validation metrics:
 - Public rendering does not require PostgreSQL, but lead capture does.
 - Deployment must run `npm run db:migrate` before serving write features.
 - At least one admin must be created with `npm run admin:create`.
-- Email notification is treated as a future integration until a provider is wired.
+- Email delivery requires `RESEND_API_KEY` and a verified `EMAIL_FROM`; without them, notifications only log a skip.
 - `proxy.ts` exists but is not active as Next.js middleware; effective authorization happens in route handlers and admin layouts.
 
 ## 13. Related documents

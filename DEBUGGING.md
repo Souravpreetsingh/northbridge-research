@@ -208,20 +208,21 @@ They are not in `allRoutes`. `robots.ts` also disallows `/admin` and `/api`.
 
 ## 10. Email, uploads, chat, and MCP
 
-| Feature             | Expected behavior                                                             |
-| ------------------- | ----------------------------------------------------------------------------- |
-| Email notifications | Skipped without `RESEND_API_KEY`; otherwise sent via Resend to the quote desk |
-| File uploads        | Filenames/sizes only; no bytes stored                                         |
-| AI/chat provider    | None; local deterministic rules only                                          |
-| MCP                 | No config or tools; expected                                                  |
+| Feature             | Expected behavior                                                                                  |
+| ------------------- | -------------------------------------------------------------------------------------------------- |
+| Email notifications | Skipped without `RESEND_API_KEY`; new quotes to the quote desk, accepted/rejected to the submitter |
+| File uploads        | Filenames/sizes only; no bytes stored                                                              |
+| AI/chat provider    | None; local deterministic rules only                                                               |
+| MCP                 | No config or tools; expected                                                                       |
 
 If an email is not arriving:
 
 1. Confirm `RESEND_API_KEY` is set in the runtime environment.
 2. Confirm `EMAIL_FROM` is verified in Resend; `onboarding@resend.dev` is test-only.
 3. Confirm `QUOTE_NOTIFICATION_EMAIL` is correct; default is `databasefreelancers01@gmail.com`.
-4. Check `[quote.notify]` logs for `skipped`, `sent`, or `delivery_failed`.
-5. Remember that the quote is already stored even if delivery fails.
+4. Check `[quote.notify]` logs for new-quote mail and `[quote.status.notify]` logs for accepted/rejected mail; look for `skipped`, `sent`, or `delivery_failed`.
+5. Confirm the status actually changed into `IN_REVIEW` or `CANCELLED`; other statuses do not send a submitter email.
+6. Remember that the quote is already stored or updated even if delivery fails.
 
 ## 11. Known content bugs
 

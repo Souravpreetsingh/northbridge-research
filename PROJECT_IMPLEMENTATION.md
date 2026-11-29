@@ -23,7 +23,7 @@ The project is a functional Next.js corporate website with content pages, server
 | Security headers             | Implemented                 | CSP, nosniff, referrer policy, frame denial, permissions policy, HSTS in prod |
 | GA4                          | Implemented but opt-in      | Active only when `NEXT_PUBLIC_GA_ID` is set                                   |
 | Chat widget                  | Implemented                 | Local rule-based assistant; no AI provider                                    |
-| Email notifications          | Implemented but opt-in      | Resend sends to `databasefreelancers01@gmail.com` when configured             |
+| Email notifications          | Implemented but opt-in      | New quotes to quote desk; accepted/rejected quotes to submitter via Resend    |
 | File uploads                 | Not implemented             | Metadata only                                                                 |
 | Automated tests              | Not implemented             | No test framework or scripts                                                  |
 | MCP                          | Not implemented             | No MCP config or code found                                                   |
@@ -123,7 +123,7 @@ See `API.md` for request and response contracts.
 
 ## 6. Known gaps and inconsistencies
 
-1. **Email notifications:** delivery requires `RESEND_API_KEY` and a verified `EMAIL_FROM`; without them the hook only logs a skip.
+1. **Email notifications:** delivery requires `RESEND_API_KEY` and a verified `EMAIL_FROM`; new quotes go to the quote desk, and accepted/rejected status changes go to the submitter. Without them, hooks only log a skip.
 2. **Uploads:** quote files and resumes are metadata strings only.
 3. **Automated tests:** no test script, framework, or spec files exist.
 4. **MCP:** no `.mcp.json`, MCP dependency, or MCP code exists.

@@ -250,6 +250,9 @@ Do not edit applied migrations in place. Add a new migration and update `db/sche
 - Without GA ID, no gtag network request occurs.
 - Without `RESEND_API_KEY`, quote notifications log a skip and no email is sent.
 - With Resend configured, a submitted quote arrives at `QUOTE_NOTIFICATION_EMAIL`, `reply_to` is the submitter, and failures are logged without failing the public POST.
+- With Resend configured, changing a quote to `IN_REVIEW` emails the submitter with the acceptance message and quote reference.
+- With Resend configured, changing a quote to `CANCELLED` emails the submitter with the not-accepted message.
+- Re-saving the same status sends no email, and changing to `CONTACTED` or `COMPLETED` sends no status email.
 - No file bytes are uploaded; only filenames/sizes are submitted.
 - Chat widget makes no network calls.
 - MCP is not configured; no MCP tools are expected.

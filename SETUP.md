@@ -82,7 +82,7 @@ Do not commit `.env`, `.env.local`, or any production credentials.
 
 ### Quote email notifications
 
-New quotes are emailed only when `RESEND_API_KEY` is configured. Set these in `.env.local`:
+Quote emails are sent only when `RESEND_API_KEY` is configured. New quotes go to the quote desk; accepted (`IN_REVIEW`) and rejected (`CANCELLED`) status changes go to the original submitter. Set these in `.env.local`:
 
 ```env
 RESEND_API_KEY=re_your_real_key
@@ -90,7 +90,7 @@ QUOTE_NOTIFICATION_EMAIL=databasefreelancers01@gmail.com
 EMAIL_FROM="FreelancersBix <quotes@freelancersbix.com>"
 ```
 
-`EMAIL_FROM` must be a sender verified in Resend. The default `FreelancersBix <onboarding@resend.dev>` is test-only. After changing env vars, restart the dev server or redeploy. Without the key, `[quote.notify] notification skipped` is expected and the quote is still stored.
+`EMAIL_FROM` must be a sender verified in Resend. The default `FreelancersBix <onboarding@resend.dev>` is test-only. After changing env vars, restart the dev server or redeploy. Without the key, `[quote.notify] notification skipped` and `[quote.status.notify] notification skipped` are expected; the quote is still stored or updated.
 
 ### Canonical URL note
 

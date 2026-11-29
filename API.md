@@ -342,7 +342,7 @@ If the database is not configured, this returns `{ "success": true, "quotes": []
 
 ### `PATCH /api/admin/quotes`
 
-Updates a quote status. Requires a same-origin `Origin` or `Referer` header.
+Updates a quote status. Requires a same-origin `Origin` or `Referer` header. Moving a quote into `IN_REVIEW` or `CANCELLED` also emails the original submitter when Resend is configured.
 
 ```json
 {
@@ -362,6 +362,8 @@ Success:
 Failures: `400 VALIDATION_ERROR`, `401 UNAUTHORIZED`, `403 FORBIDDEN`, `404 NOT_FOUND`.
 
 > The `id` must be the internal UUID from the admin list, not the public `FBX-XXXXXX` tracker ID.
+
+> Status-change email is opt-in through `RESEND_API_KEY`. It goes to the submitter's `contactEmail`, with the quote desk as `reply_to`, and delivery failures are logged without failing the PATCH. No email is sent when the status is unchanged or moves to another status.
 
 ---
 
