@@ -228,20 +228,18 @@ npm run db:migrate
 - No `vercel.json` required.
 - Public rendering does not require database, email, or environment variables.
 
-The repo has no remote configured in the current workspace. Push to a repository you control before importing into Vercel.
+The repository is hosted at [Souravpreetsingh/northbridge-research](https://github.com/Souravpreetsingh/northbridge-research). Connect it to Vercel if deploying there.
 
-### Render production reference
+### Render deployment
 
-`DEPLOYMENT_REPORT_2026-10-08.md` records:
-
-- URL: `https://freelancersbix.onrender.com`
-- Service: `freelancersbix`
+- Current service: `northbridge-research`
+- Current URL: `https://northbridge-research.onrender.com`
+- Legacy service: `northbridge-research-legacy` at `https://freelancersbix.onrender.com`
 - Build: `npm ci && npm run build`
 - Start: `npm run db:migrate && npm start`
-- Env vars: `DATABASE_URL`, `NODE_VERSION=22`, `NEXT_PUBLIC_SITE_URL=https://freelancersbix.com`
 - Health check: `/`
 
-Treat that report as historical evidence, not the current API contract.
+The dated `DEPLOYMENT_REPORT_2026-10-08.md` describes the legacy deployment and is historical evidence, not the current deployment reference. Existing custom domains were not moved to the new service.
 
 ## 9. Troubleshooting quick reference
 

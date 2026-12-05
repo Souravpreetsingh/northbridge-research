@@ -194,16 +194,15 @@ Documented in `docs/vercel-deployment.md`:
 
 ### Render
 
-Documented in `DEPLOYMENT_REPORT_2026-10-08.md`:
-
-- Service: `freelancersbix`
-- Production URL: `https://freelancersbix.onrender.com`
+- Current service: `northbridge-research`
+- Production URL: `https://northbridge-research.onrender.com`
+- Legacy service: `northbridge-research-legacy` at `https://freelancersbix.onrender.com`
 - Build: `npm ci && npm run build`
 - Start: `npm run db:migrate && npm start`
-- Env vars: `DATABASE_URL`, `NODE_VERSION=22`, `NEXT_PUBLIC_SITE_URL=https://freelancersbix.com`
+- Environment variables: `DATABASE_URL`, `NODE_VERSION`, `NEXT_PUBLIC_SITE_URL`
 - Health check: `/`
 
-The report is historical; use `API.md` for current API contracts.
+Existing custom domains were not moved to the new service. `DEPLOYMENT_REPORT_2026-10-08.md` is historical; use `API.md` for current API contracts.
 
 ## 10. MCP
 
