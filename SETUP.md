@@ -1,6 +1,6 @@
 # Setup Guide
 
-Last updated: 2026-11-30
+Last updated: 2026-12-05
 
 This guide covers local development, database setup, admin creation, environment variables, verification, and deployment references for FreelancersBix.
 
@@ -234,7 +234,7 @@ The repository is hosted at [Souravpreetsingh/northbridge-research](https://gith
 
 - Current service: `northbridge-research`
 - Current URL: `https://northbridge-research.onrender.com`
-- Legacy service: `northbridge-research-legacy` at `https://freelancersbix.onrender.com`
+- Legacy URL: `https://freelancersbix.onrender.com` permanently redirects to the current URL.
 - Build: `npm ci && npm run build`
 - Start: `npm run db:migrate && npm start`
 - Health check: `/`

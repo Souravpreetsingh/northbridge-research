@@ -1,6 +1,6 @@
 # Testing & QA
 
-Last updated: 2026-11-30
+Last updated: 2026-12-05
 
 ## 1. Testing status
 
@@ -86,6 +86,7 @@ npm run start -- -p 3002
 | `/admin` unauthenticated            | 307 redirect to `/admin/login`                    |
 | `/robots.txt`                       | 200                                               |
 | `/sitemap.xml`                      | 200                                               |
+| Legacy Render URL with a path/query | 308 to the current URL, preserving path and query |
 
 Quick check:
 

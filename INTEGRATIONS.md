@@ -1,6 +1,6 @@
 # Integrations
 
-Last updated: 2026-11-30
+Last updated: 2026-12-05
 
 This document lists internal code integrations, external services, and documented-but-unimplemented connections.
 
@@ -196,7 +196,7 @@ Documented in `docs/vercel-deployment.md`:
 
 - Current service: `northbridge-research`
 - Production URL: `https://northbridge-research.onrender.com`
-- Legacy service: `northbridge-research-legacy` at `https://freelancersbix.onrender.com`
+- Legacy URL: `https://freelancersbix.onrender.com` permanently redirects to the production URL.
 - Build: `npm ci && npm run build`
 - Start: `npm run db:migrate && npm start`
 - Environment variables: `DATABASE_URL`, `NODE_VERSION`, `NEXT_PUBLIC_SITE_URL`

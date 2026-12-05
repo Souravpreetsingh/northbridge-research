@@ -71,6 +71,16 @@ const nextConfig: NextConfig = {
   outputFileTracingRoot: path.join(__dirname),
   /** Hide the local Next.js dev overlay badge. */
   devIndicators: false,
+  async redirects() {
+    return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "^freelancersbix\\.onrender\\.com$" }],
+        destination: "https://northbridge-research.onrender.com/:path*",
+        permanent: true,
+      },
+    ];
+  },
   /** Apply the security headers above to every response. */
   async headers() {
     return [{ source: "/(.*)", headers: securityHeaders }];
