@@ -31,7 +31,7 @@ export function BusinessRelated() {
   return (
     <ServiceRelated
       eyebrow="Complementary Capabilities"
-      title="Explore Related FreelancersBix Services"
+      title="Explore Related Northbridge Research Services"
       lead="Connect strategic consulting seamlessly with operational execution across our global multi-disciplinary platform."
       items={RELATED}
       ctaLabel="View Practice"

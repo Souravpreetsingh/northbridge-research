@@ -19,8 +19,8 @@ export function ServicesCTA() {
           Have A Requirement? Let’s Find The Right Solution.
         </h2>
         <p className="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
-          Share your requirement with FreelancersBix and our multidisciplinary team can help identify the appropriate
-          service, define scope boundaries, and orchestrate next steps.
+          Share your requirement with Northbridge Research and our multidisciplinary team can help identify the
+          appropriate service, define scope boundaries, and orchestrate next steps.
         </p>
         <div className="flex flex-wrap items-center justify-center gap-space-md mt-space-md">
           <Link

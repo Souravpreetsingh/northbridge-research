@@ -13,7 +13,7 @@ import { pageMetadata } from "@/lib/design/seo";
 
 export const metadata: Metadata = pageMetadata("/contact", "Contact", {
   description:
-    "Contact FreelancersBix for research, business support, foreign accounting, data services, content and digital assistance. Share your requirement and our multidisciplinary team will map out the exact path forward.",
+    "Contact Northbridge Research for research, business support, foreign accounting, data services, content and digital assistance. Share your requirement and our multidisciplinary team will map out the exact path forward.",
 });
 
 export default function ContactPage() {

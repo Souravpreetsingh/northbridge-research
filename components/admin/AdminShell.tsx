@@ -10,7 +10,7 @@ export function AdminShell({ admin, children }: { admin: AdminIdentity; children
       <div className="mx-auto max-w-[1440px] px-margin-mobile md:px-margin py-space-lg">
         <header className="mb-space-lg flex flex-wrap items-center justify-between gap-space-md border-b border-outline-variant pb-space-md">
           <div className="flex items-center gap-space-sm">
-            <span className="font-headline-md text-headline-md font-bold text-primary">FreelancersBix</span>
+            <span className="font-headline-md text-headline-md font-bold text-primary">Northbridge Research</span>
             <span className="rounded-full bg-secondary-container px-space-sm py-1 font-label-sm text-label-sm font-semibold uppercase tracking-widest text-on-secondary-container">
               Admin
             </span>

@@ -138,7 +138,7 @@ export function Header() {
     <header className="fixed inset-x-0 top-0 z-50 px-3 pt-3 md:px-4 md:pt-4">
       <div
         className={cn(
-          "relative mx-auto w-full max-w-[1600px] rounded-2xl border backdrop-blur-md transition-all duration-300 ease-out",
+          "relative z-50 mx-auto w-full max-w-[1600px] rounded-2xl border backdrop-blur-md transition-all duration-300 ease-out",
           scrolled || mobileOpen
             ? "border-outline-variant/80 bg-surface-container-low shadow-[0_2px_6px_rgba(32,39,34,0.07),0_20px_44px_-18px_rgba(32,39,34,0.35)]"
             : "border-outline-variant/50 bg-surface-container-low/95 shadow-[0_2px_4px_rgba(32,39,34,0.05),0_12px_28px_-16px_rgba(32,39,34,0.28)]",
@@ -157,10 +157,10 @@ export function Header() {
           )}
         >
           {/* Brand */}
-          <Link href="/" className="flex items-center gap-space-sm" aria-label="FreelancersBix — home">
+          <Link href="/" className="flex items-center gap-space-sm" aria-label="Northbridge Research — home">
             <DiagonalBars className="hidden sm:flex" />
             <Image
-              alt="FreelancersBix Logo"
+              alt="Northbridge Research Logo"
               className="h-8 w-auto object-contain md:h-9"
               height={512}
               priority
@@ -169,7 +169,7 @@ export function Header() {
               width={512}
             />
             <span className="font-headline-sm text-headline-sm font-bold tracking-tight text-primary">
-              FreelancersBix
+              Northbridge Research
             </span>
           </Link>
 

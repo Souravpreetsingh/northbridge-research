@@ -10,8 +10,8 @@ export function CareerBrand() {
         </h2>
         <div className="w-16 h-0.5 bg-signal-green" />
         <p className="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
-          At FreelancersBix, we aim to create an environment where professional knowledge, curiosity and responsible
-          execution can come together without organizational noise.
+          At Northbridge Research, we aim to create an environment where professional knowledge, curiosity and
+          responsible execution can come together without organizational noise.
         </p>
       </div>
     </section>

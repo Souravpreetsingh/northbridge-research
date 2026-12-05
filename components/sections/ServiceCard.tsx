@@ -15,6 +15,8 @@ interface ServiceCardProps {
   highlight?: boolean;
   /** Full-width bento card layout (used for the 7th category on the home grid). */
   wide?: boolean;
+  /** Extra layout classes for the root card element. */
+  className?: string;
 }
 
 export function ServiceCard({
@@ -26,6 +28,7 @@ export function ServiceCard({
   linkLabel = "Explore Service",
   highlight = false,
   wide = false,
+  className,
 }: ServiceCardProps) {
   return (
     <div
@@ -34,6 +37,7 @@ export function ServiceCard({
         highlight &&
           "bg-gradient-to-br from-surface-container-high via-surface-container to-surface-container-lowest border-2 border-signal-green/70 shadow-[0_12px_40px_rgba(22,122,82,0.15)] relative overflow-hidden",
         wide && "md:col-span-2 lg:col-span-3",
+        className,
       )}
     >
       {highlight ? <DiagonalLines className="-right-6 -top-6 h-32 w-32 opacity-70" /> : null}

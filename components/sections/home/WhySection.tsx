@@ -35,8 +35,9 @@ export function WhySection() {
     <section className="w-full bg-surface py-space-4xl px-margin-mobile md:px-margin border-b border-outline-variant/15">
       <div className="max-w-7xl mx-auto flex flex-col gap-space-3xl">
         <SectionHeading
-          eyebrow="Why FreelancersBix"
+          eyebrow="Why Northbridge Research"
           title="More than a service provider. A reliable support partner."
+          animation="words"
         />
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-lg">
           {WHY_ITEMS.map((item) => (

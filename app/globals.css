@@ -236,6 +236,26 @@
   --fbx-child: 990ms;
 }
 
+/* Services deck — the grid's children begin stacked at its centre like a
+   dealt deck, then fan out into their slots. Offsets are set by DealCards. */
+.fbx-deal-cards {
+  position: relative;
+}
+
+.fbx-deal-cards > [data-deal-card] {
+  transform-origin: 50% 88%;
+  transition:
+    transform 900ms var(--fbx-ease-enter),
+    opacity 560ms var(--fbx-ease-standard);
+  transition-delay: var(--deal-delay, 0ms);
+  will-change: transform, opacity;
+}
+
+.fbx-deal-cards:not(.is-dealt) > [data-deal-card] {
+  opacity: 0;
+  transform: translate3d(var(--deal-x, 0px), var(--deal-y, 0px), 0) rotate(var(--deal-r, 0deg)) scale(0.72);
+}
+
 /* Process-section connector line — draws left→right when the grid reveals. */
 .fbx-process-line {
   position: absolute;
@@ -407,6 +427,72 @@ textarea {
   animation: fbx-pop 0.3s var(--fbx-ease-standard) both;
 }
 
+/* Value strip marquee — two identical card groups form one track. Each group
+   carries a trailing gap, so shifting the track by exactly -50% lands on the
+   duplicate's first card: the rightward drift loops with no visible seam. */
+@keyframes fbx-marquee-right {
+  from {
+    transform: translateX(-50%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.fbx-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: fbx-marquee-right 46s linear infinite;
+  will-change: transform;
+}
+
+/* Section heading word rise — each word lifts into place in sequence once the
+   surrounding Reveal wrapper becomes visible. Outside a Reveal wrapper the
+   words stay visible, so no-JS and plain usage are safe. */
+@keyframes fbx-word-rise {
+  from {
+    opacity: 0;
+    transform: translateY(0.6em);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.fbx-word {
+  display: inline-block;
+  will-change: transform, opacity;
+}
+
+.fbx-reveal .fbx-word {
+  opacity: 0;
+  transform: translateY(0.6em);
+}
+
+.fbx-reveal.is-visible .fbx-word {
+  animation: fbx-word-rise 0.7s var(--fbx-ease-enter) both;
+  animation-delay: calc(var(--fbx-word-index, 0) * 70ms);
+}
+
+/* The small green rule stretches in rhythm with the word rise. */
+@keyframes fbx-bar-breathe {
+  0%,
+  100% {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scaleX(1.55);
+    opacity: 0.6;
+  }
+}
+
+.fbx-bar-breathe {
+  transform-origin: left center;
+  animation: fbx-bar-breathe 8s ease-in-out infinite;
+}
+
 /* Opacity-only entrance used under prefers-reduced-motion so entrances
    (hero, menu, nav, pop) remain visible but without any movement. */
 @keyframes fbx-fade-only {
@@ -431,6 +517,22 @@ textarea {
 
   .fbx-geo-drift {
     animation: none !important;
+  }
+
+  /* The looping value strip keeps drifting for continuity — just slower. */
+  .fbx-marquee-track {
+    animation-duration: 120s;
+  }
+
+  /* The services deck still staggers in, but settles without the fan-out. */
+  .fbx-deal-cards > [data-deal-card] {
+    transition: opacity 0.24s ease;
+    transition-delay: var(--deal-delay, 0ms);
+  }
+
+  .fbx-deal-cards:not(.is-dealt) > [data-deal-card] {
+    opacity: 0;
+    transform: none;
   }
 
   /* Hover lift is removed; colour transitions may remain. */
@@ -471,6 +573,17 @@ textarea {
   .fbx-reveal.is-visible,
   .fbx-reveal[data-fbx-stagger].is-visible > * > * {
     opacity: 1;
+  }
+
+  /* Heading words still stagger, but as a calm fade with no lift. */
+  .fbx-reveal .fbx-word {
+    opacity: 0;
+    transform: none;
+  }
+
+  .fbx-reveal.is-visible .fbx-word {
+    animation: fbx-fade-only 0.3s ease both;
+    animation-delay: calc(var(--fbx-word-index, 0) * 40ms);
   }
 
   .fbx-process-line {

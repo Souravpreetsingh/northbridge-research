@@ -42,7 +42,7 @@ const items = [
     a: "Turnaround depends on project scope and research intensity. Concise articles or web copy typically complete in 2–4 business days; extensive institutional reports or technical documentation can take 1–2 weeks with phased interim milestone deliveries.",
   },
   {
-    q: "How do I start a writing or editing project with FreelancersBix?",
+    q: "How do I start a writing or editing project with Northbridge Research?",
     a: 'Submit an inquiry through our "Get a Quote" portal with your project outline, target word count, timeline, and source materials. Our team will review the scope and return a transparent, fixed-price proposal within 24 business hours.',
   },
 ];

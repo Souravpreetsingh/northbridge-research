@@ -7,7 +7,7 @@ export const SERVICE_FAQS: { question: string; answer: string }[] = [
       "We support students, researchers, early-stage entrepreneurs, established corporate executives, and international small-to-medium businesses requiring specialized execution in research, accounting, content, or digital operations.",
   },
   {
-    question: "What services does FreelancersBix provide?",
+    question: "What services does Northbridge Research provide?",
     answer:
       "We operate across seven core practices: Academic & Research Support, Business Research & Consulting, Foreign Accounting & Bookkeeping, Business & Startup Support, Content & Professional Writing, Data & Research Services, and Digital/Administrative Support.",
   },

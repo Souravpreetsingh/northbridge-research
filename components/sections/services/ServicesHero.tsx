@@ -36,7 +36,8 @@ export function ServicesHero() {
               className="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mt-space-xs"
             >
               From academic research and business consulting to foreign accounting, data analysis and digital support,
-              FreelancersBix provides structured professional services designed around your exact operational goals.
+              Northbridge Research provides structured professional services designed around your exact operational
+              goals.
             </p>
             <div
               data-hero-item

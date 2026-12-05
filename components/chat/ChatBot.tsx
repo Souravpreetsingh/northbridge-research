@@ -47,7 +47,7 @@ const RULES: Rule[] = [
   {
     patterns: [/\b(hello|hi|hey|hallo|good (morning|afternoon|evening))\b/],
     reply: {
-      text: "Hello. I am the FreelancersBix virtual assistant. Ask me about our services, request a quote or find the right page.",
+      text: "Hello. I am the Northbridge Research virtual assistant. Ask me about our services, request a quote or find the right page.",
       links: [link("All services", "/services"), link("Contact page", "/contact")],
     },
   },
@@ -81,9 +81,9 @@ const RULES: Rule[] = [
     },
   },
   {
-    patterns: [/\b(about|about us|company|who are you|who is freelancersbix|your team|agency)\b/],
+    patterns: [/\b(about|about us|company|who are you|who is northbridge research|your team|agency)\b/],
     reply: {
-      text: "FreelancersBix is a professional research, business, accounting, data and digital support practice serving students, professionals, startups and businesses worldwide.",
+      text: "Northbridge Research is a professional research, business, accounting, data and digital support practice serving students, professionals, startups and businesses worldwide.",
       links: [link("About us", "/about"), link("Contact page", "/contact")],
     },
   },
@@ -197,7 +197,7 @@ export function ChatBot() {
     {
       id: 1,
       role: "bot",
-      text: "Hello. I am the FreelancersBix virtual assistant. Ask me about services, quotes, careers or support - or pick a suggestion below.",
+      text: "Hello. I am the Northbridge Research virtual assistant. Ask me about services, quotes, careers or support - or pick a suggestion below.",
       links: [link("All services", "/services")],
     },
   ]);
@@ -280,7 +280,7 @@ export function ChatBot() {
         <div
           id="fbx-chat-panel"
           role="dialog"
-          aria-label="FreelancersBix virtual assistant"
+          aria-label="Northbridge Research virtual assistant"
           className="fbx-nav-in fixed bottom-24 right-4 z-40 flex w-[min(380px,calc(100vw-32px))] flex-col overflow-hidden rounded-2xl border border-outline-variant/70 bg-whiteout shadow-[0_28px_64px_-24px_rgba(32,39,34,0.45)]"
         >
           <div className="relative flex items-center gap-3 overflow-hidden bg-brand-deep px-4 py-3 text-whiteout">
@@ -293,7 +293,9 @@ export function ChatBot() {
               }}
             />
             <div className="relative flex min-w-0 flex-col">
-              <span className="font-headline-sm text-[15px] font-bold tracking-tight">FreelancersBix Assistant</span>
+              <span className="font-headline-sm text-[15px] font-bold tracking-tight">
+                Northbridge Research Assistant
+              </span>
               <span className="font-label-sm text-[11px] uppercase tracking-[0.16em] text-whiteout/70">
                 Services &middot; Quotes &middot; Support
               </span>

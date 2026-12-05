@@ -8,6 +8,7 @@ export function AboutIntro() {
         <SectionHeading
           eyebrow="Who We Are"
           title="Support that combines research, expertise and execution."
+          animation="words"
           className="flex flex-col gap-space-xs mb-space-2xl"
           titleClassName="max-w-3xl"
           eyebrowBold={false}
@@ -21,7 +22,7 @@ export function AboutIntro() {
             </p>
             <div className="p-space-lg rounded-xl bg-surface-container border-l-4 border-signal-green text-primary">
               <p className="font-headline-sm text-headline-sm font-semibold tracking-tight text-primary">
-                “Expertise should make complex work simpler.”
+                &quot;Expertise should make complex work simpler&quot;
               </p>
               <p className="font-body-sm text-body-sm text-on-surface-variant mt-space-xs">
                 Every deliverable is crafted to provide immediate operational clarity and structural rigor.
@@ -29,7 +30,7 @@ export function AboutIntro() {
             </div>
           </div>
           <div className="lg:col-span-5 grid grid-cols-2 gap-space-md">
-            <div className="p-space-lg rounded-xl bg-surface-container border border-outline-variant/30 flex flex-col gap-space-sm hover:border-signal-green/40 transition-colors">
+            <div className="p-space-lg rounded-xl bg-surface-container border border-outline-variant/30 flex flex-col gap-space-md hover:border-signal-green/40 transition-colors">
               <MaterialIcon name="manage_search" className="text-signal-green text-3xl" />
               <span className="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">
                 Pillar 01
@@ -39,7 +40,7 @@ export function AboutIntro() {
                 Evidence-based inquiry grounded in primary data &amp; verified sources.
               </p>
             </div>
-            <div className="p-space-lg rounded-xl bg-surface-container border border-outline-variant/30 flex flex-col gap-space-sm hover:border-signal-green/40 transition-colors">
+            <div className="p-space-lg rounded-xl bg-surface-container border border-outline-variant/30 flex flex-col gap-space-md hover:border-signal-green/40 transition-colors">
               <MaterialIcon name="analytics" className="text-secondary text-3xl" />
               <span className="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">
                 Pillar 02
@@ -49,7 +50,7 @@ export function AboutIntro() {
                 Converting dense datasets and variables into actionable patterns.
               </p>
             </div>
-            <div className="p-space-lg rounded-xl bg-surface-container border border-outline-variant/30 flex flex-col gap-space-sm hover:border-signal-green/40 transition-colors">
+            <div className="p-space-lg rounded-xl bg-surface-container border border-outline-variant/30 flex flex-col gap-space-md hover:border-signal-green/40 transition-colors">
               <MaterialIcon name="insights" className="text-secondary text-3xl" />
               <span className="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">
                 Pillar 03
@@ -59,7 +60,7 @@ export function AboutIntro() {
                 Structuring actionable frameworks aligned with commercial goals.
               </p>
             </div>
-            <div className="p-space-lg rounded-xl bg-surface-container border border-outline-variant/30 flex flex-col gap-space-sm hover:border-signal-green/40 transition-colors">
+            <div className="p-space-lg rounded-xl bg-surface-container border border-outline-variant/30 flex flex-col gap-space-md hover:border-signal-green/40 transition-colors">
               <MaterialIcon name="task_alt" className="text-signal-green text-3xl" />
               <span className="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">
                 Pillar 04
@@ -111,6 +112,7 @@ export function AboutMission() {
           eyebrow="Our Mission"
           title="To make professional expertise more accessible, structured and reliable."
           description="Our mission is to help clients move from questions and requirements to clear, useful and professionally prepared outcomes through research, analysis, creativity and disciplined execution."
+          animation="wipe"
           className="flex flex-col gap-space-xs max-w-3xl"
           descriptionClassName="font-body-lg text-body-lg text-on-surface-variant mt-space-sm"
           eyebrowBold={false}
@@ -144,7 +146,8 @@ export function AboutVision() {
           <SectionHeading
             eyebrow="Our Vision"
             title="To become a trusted global partner for professional support and business solutions."
-            description="We envision FreelancersBix as a reliable professional-services platform connecting expertise with the people and organizations that need it — across research, business, accounting, data and digital operations."
+            description="We envision Northbridge Research as a reliable professional-services platform connecting expertise with the people and organizations that need it — across research, business, accounting, data and digital operations."
+            animation="words"
             className="flex flex-col gap-space-md"
             descriptionClassName="font-body-lg text-body-lg text-on-surface-variant leading-relaxed"
             eyebrowBold={false}
@@ -161,50 +164,6 @@ export function AboutVision() {
               <span className="font-body-sm text-body-sm text-on-surface-variant">
                 Direct access to specialists without institutional bureaucracy.
               </span>
-            </div>
-          </div>
-        </div>
-        <div className="lg:col-span-6 relative">
-          <div className="w-full aspect-[4/3] rounded-xl bg-surface-container-lowest border border-outline-variant/30 p-space-lg flex flex-col justify-between relative overflow-hidden">
-            <svg className="absolute inset-0 w-full h-full opacity-40 text-deep-sage" fill="none" viewBox="0 0 500 350">
-              <path
-                d="M 50 175 Q 150 50 250 175 T 450 175"
-                stroke="currentColor"
-                strokeDasharray="4 4"
-                strokeWidth="1"
-              />
-              <path d="M 80 220 Q 200 320 320 180 T 420 120" stroke="currentColor" strokeWidth="1" />
-              <circle cx="90" cy="140" fill="#167A52" r="5" />
-              <circle cx="210" cy="110" fill="#B9DCC9" r="4" />
-              <circle cx="340" cy="190" fill="#0D5F40" r="6" />
-              <circle cx="410" cy="130" fill="#167A52" r="5" />
-              <circle cx="160" cy="240" fill="#0D5F40" r="4" />
-              <circle cx="280" cy="270" fill="#B9DCC9" r="3" />
-              <line stroke="#167A52" strokeOpacity="0.5" strokeWidth="1" x1="90" x2="210" y1="140" y2="110" />
-              <line stroke="#0D5F40" strokeOpacity="0.3" strokeWidth="1" x1="210" x2="340" y1="110" y2="190" />
-              <line stroke="#167A52" strokeOpacity="0.5" strokeWidth="1" x1="340" x2="410" y1="190" y2="130" />
-              <line stroke="#B9DCC9" strokeOpacity="0.3" strokeWidth="1" x1="160" x2="280" y1="240" y2="270" />
-            </svg>
-            <div className="relative z-10 flex items-center justify-between">
-              <span className="font-label-sm text-label-sm text-signal-green font-mono">GLOBAL DISCIPLINE NETWORK</span>
-              <div className="flex items-center gap-1.5 px-2 py-0.5 rounded bg-surface-container text-primary font-label-sm text-label-sm border border-outline-variant/30">
-                <span className="w-1.5 h-1.5 rounded-full bg-signal-green" />
-                24/7 Cross-Timezone
-              </div>
-            </div>
-            <div className="relative z-10 grid grid-cols-3 gap-space-sm pt-space-xl">
-              <div className="p-space-sm rounded bg-surface-container/80 border border-outline-variant/30 text-center">
-                <div className="font-label-sm text-label-sm text-on-surface-variant uppercase">Academic</div>
-                <div className="font-headline-sm text-headline-sm text-primary font-bold">Standard</div>
-              </div>
-              <div className="p-space-sm rounded bg-surface-container/80 border border-outline-variant/30 text-center">
-                <div className="font-label-sm text-label-sm text-on-surface-variant uppercase">Financial</div>
-                <div className="font-headline-sm text-headline-sm text-secondary font-bold">GAAP/IFRS</div>
-              </div>
-              <div className="p-space-sm rounded bg-surface-container/80 border border-outline-variant/30 text-center">
-                <div className="font-label-sm text-label-sm text-on-surface-variant uppercase">Operations</div>
-                <div className="font-headline-sm text-headline-sm text-primary font-bold">Agile</div>
-              </div>
             </div>
           </div>
         </div>

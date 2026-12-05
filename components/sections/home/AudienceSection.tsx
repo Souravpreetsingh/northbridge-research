@@ -34,7 +34,11 @@ export function AudienceSection() {
   return (
     <section className="w-full bg-surface py-space-4xl px-margin-mobile md:px-margin border-b border-outline-variant/15">
       <div className="max-w-7xl mx-auto flex flex-col gap-space-3xl">
-        <SectionHeading eyebrow="Target Cohorts" title="Built for people and businesses that need expertise." />
+        <SectionHeading
+          eyebrow="Target Cohorts"
+          title="Built for people and businesses that need expertise."
+          animation="fade"
+        />
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-lg">
           {AUDIENCES.map((item) => (
             <div

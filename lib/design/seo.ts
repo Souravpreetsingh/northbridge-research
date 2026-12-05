@@ -17,7 +17,7 @@ export const openGraphImage = {
   url: "/images/og-default.png",
   width: 1200,
   height: 630,
-  alt: "FreelancersBix — Research. Analyse. Create. Deliver.",
+  alt: "Northbridge Research — Research. Analyse. Create. Deliver.",
 } as const;
 
 export const baseOpenGraph = {

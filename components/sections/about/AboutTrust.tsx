@@ -10,6 +10,7 @@ export function AboutQuality() {
         <SectionHeading
           eyebrow="Integrity & Standards"
           title="Built on professionalism and trust."
+          animation="fade"
           className="flex flex-col gap-space-xs text-center items-center"
           eyebrowBold={false}
         />
@@ -99,8 +100,8 @@ export function AboutCTA() {
               Let’s work on your next requirement.
             </h2>
             <p className="font-body-lg text-body-lg text-on-surface-variant">
-              Whether you need research, accounting, business support, data analysis or digital assistance,
-              FreelancersBix is ready to help.
+              Whether you need research, accounting, business support, data analysis or digital assistance, Northbridge
+              Research is ready to help.
             </p>
           </div>
           <div className="flex flex-col sm:flex-row items-center gap-space-md w-full lg:w-auto relative z-10 shrink-0">

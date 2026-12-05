@@ -42,6 +42,7 @@ export function AboutPrinciples() {
         <SectionHeading
           eyebrow="What We Believe"
           title="Professional work should be clear, useful and dependable."
+          animation="wipe"
           className="flex flex-col gap-space-xs"
           eyebrowBold={false}
         />
@@ -98,6 +99,7 @@ export function AboutApproach() {
         <SectionHeading
           eyebrow="How We Work"
           title="Research. Analyse. Create. Deliver."
+          animation="words"
           className="flex flex-col gap-space-xs"
           eyebrowBold={false}
         />

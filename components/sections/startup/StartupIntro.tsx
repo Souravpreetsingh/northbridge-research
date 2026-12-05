@@ -40,8 +40,8 @@ export function StartupIntro() {
           <div className="space-y-space-md font-body-md text-body-md text-on-surface-variant">
             <p>
               Starting or growing a business involves more than having an idea. It requires research, planning,
-              documentation, market understanding and clear operational thinking. FreelancersBix provides structured
-              business and startup support designed around specific requirements and objectives.
+              documentation, market understanding and clear operational thinking. Northbridge Research provides
+              structured business and startup support designed around specific requirements and objectives.
             </p>
             <p>
               Whether you are developing an initial business concept, preparing a business plan, researching a market or

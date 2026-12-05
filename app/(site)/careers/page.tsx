@@ -16,7 +16,7 @@ import { pageMetadata } from "@/lib/design/seo";
 
 export const metadata: Metadata = pageMetadata("/careers", "Careers", {
   description:
-    "Careers at FreelancersBix: build meaningful work with a team that values expertise across research, business, accounting, data, content, digital and technical practice fields.",
+    "Careers at Northbridge Research: build meaningful work with a team that values expertise across research, business, accounting, data, content, digital and technical practice fields.",
 });
 
 export default function CareersPage() {

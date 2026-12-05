@@ -36,10 +36,10 @@ export function ForeignIntro() {
             Keep Financial Operations Organized, Accurate And Easier To Manage.
           </h2>
           <p className="mt-space-md font-body-lg text-body-lg text-on-surface-variant max-w-3xl">
-            FreelancersBix provides structured accounting and bookkeeping support for businesses that need dependable
-            assistance with financial administration, transaction records, reconciliations, reporting, and day-to-day
-            accounting workflows. Our role is to support organized financial operations while helping clients maintain
-            clearer records and more efficient processes.
+            Northbridge Research provides structured accounting and bookkeeping support for businesses that need
+            dependable assistance with financial administration, transaction records, reconciliations, reporting, and
+            day-to-day accounting workflows. Our role is to support organized financial operations while helping clients
+            maintain clearer records and more efficient processes.
           </p>
         </div>
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-stretch">

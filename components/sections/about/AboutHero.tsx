@@ -16,7 +16,7 @@ export function AboutHero() {
           >
             <span className="w-2 h-2 rounded-full bg-signal-green animate-pulse" />
             <span className="font-label-sm text-label-sm uppercase tracking-widest text-primary">
-              About FreelancersBix
+              About Northbridge Research
             </span>
           </div>
           <h1

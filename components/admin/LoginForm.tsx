@@ -55,7 +55,7 @@ export function LoginForm() {
       <div className="w-full max-w-sm rounded-xl bg-surface-container p-space-xl shadow-2xl">
         <div className="mb-space-lg">
           <span className="font-label-md text-label-md uppercase tracking-widest text-signal-green font-semibold">
-            FreelancersBix
+            Northbridge Research
           </span>
           <h1 className="font-headline-md text-headline-md font-bold text-primary">Admin sign in</h1>
           <p className="mt-1 font-body-sm text-body-sm text-on-surface-variant">

@@ -14,7 +14,7 @@ export function CareerCTA() {
               Ready to build your next chapter?
             </h2>
             <p className="font-body-md text-body-md text-on-surface-variant">
-              Explore current opportunities or introduce yourself to the FreelancersBix team today.
+              Explore current opportunities or introduce yourself to the Northbridge Research team today.
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-space-md z-10 shrink-0">

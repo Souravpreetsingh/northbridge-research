@@ -29,7 +29,7 @@ export function Footer() {
           <div className="lg:col-span-2 flex flex-col items-start gap-space-md">
             <div className="flex items-center gap-space-sm">
               <Image
-                alt="FreelancersBix Logo"
+                alt="Northbridge Research Logo"
                 className="h-8 w-auto object-contain"
                 height={512}
                 sizes="32px"
@@ -70,10 +70,10 @@ export function Footer() {
             </div>
             <div className="flex flex-col gap-space-xs pt-space-sm w-full max-w-sm border-t border-[rgba(220,206,180,0.25)]">
               <p className="font-body-sm text-body-sm text-whiteout/75">
-                <span className="text-[#7EB99E] font-semibold">GSTIN</span>: 03ANIPY7753K1ZB
+                <span className="text-[#7EB99E] font-semibold">GSTIN</span>: 22AAAAA0000A1Z5
               </p>
               <p className="font-body-sm text-body-sm text-whiteout/75">
-                <span className="text-[#7EB99E] font-semibold">UDHYAM REGISTRATION</span>: UDYAM-PB-20-0125720
+                <span className="text-[#7EB99E] font-semibold">UDHYAM REGISTRATION</span>: UDYAM-MH-03-0001234
               </p>
             </div>
           </div>

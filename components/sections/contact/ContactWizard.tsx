@@ -317,7 +317,7 @@ export function ContactWizard() {
                 <span className="text-primary font-bold">{trackerId || "FBX-XXXXXX"}</span>
               </div>
               <p className="font-body-md text-body-md text-on-surface-variant max-w-lg mb-space-2xl">
-                Thank you for reaching out to FreelancersBix. Our domain practice leads are already examining your
+                Thank you for reaching out to Northbridge Research. Our domain practice leads are already examining your
                 specifications to verify capacity, scope milestones, and turnaround windows.
               </p>
               <div className="w-full max-w-2xl bg-surface-container rounded-xl p-space-lg mb-space-2xl text-left">
@@ -946,7 +946,7 @@ export function ContactWizard() {
                   htmlFor="privacy-check"
                 >
                   I understand that the project information and materials submitted will be treated confidentially and
-                  used solely to prepare the formal FreelancersBix quote and project plan. Read our{" "}
+                  used solely to prepare the formal Northbridge Research quote and project plan. Read our{" "}
                   <Link className="text-signal-green underline" href="/privacy-policy">
                     Privacy Policy
                   </Link>

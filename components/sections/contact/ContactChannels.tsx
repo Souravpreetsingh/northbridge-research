@@ -16,7 +16,7 @@ const OPTIONS: {
     icon: "contact_support",
     iconColor: "text-signal-green",
     title: "General Enquiries",
-    text: "Have general questions about how FreelancersBix operates, payment structures, or service coverage?",
+    text: "Have general questions about how Northbridge Research operates, payment structures, or service coverage?",
     link: `mailto:${SITE.email}`,
     linkLabel: "Contact Us",
     linkIcon: "arrow_forward",

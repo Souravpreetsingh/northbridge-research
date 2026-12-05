@@ -27,7 +27,7 @@ const FAQS: ServiceFAQItem[] = [
   },
   {
     q: "Do you provide investment, legal, or licensed financial advice?",
-    a: "No. FreelancersBix provides research, documentation, and operational planning support. We do not act as broker-dealers, investment advisors, legal counsel, or certified auditing bodies. All deliverables serve informational and organizational purposes.",
+    a: "No. Northbridge Research provides research, documentation, and operational planning support. We do not act as broker-dealers, investment advisors, legal counsel, or certified auditing bodies. All deliverables serve informational and organizational purposes.",
   },
   {
     q: "How do you approach business process documentation?",

@@ -35,8 +35,8 @@ export function AcademicIntro() {
             </h2>
             <p className="font-body-md text-body-md text-on-surface-variant mb-space-lg">
               Research projects often involve large amounts of information, complex academic parameters, and multiple
-              stages of analysis. FreelancersBix helps organize the process into an articulate, traceable workflow —
-              bridging initial scope scoping with final presentation.
+              stages of analysis. Northbridge Research helps organize the process into an articulate, traceable workflow
+              — bridging initial scope scoping with final presentation.
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-space-xs py-space-md">

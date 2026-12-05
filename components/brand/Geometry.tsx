@@ -1,7 +1,7 @@
 import { cn } from "@/lib/utils/cn";
 
 /**
- * FreelancersBix geometric brand language — angular corner compositions,
+ * Northbridge Research geometric brand language — angular corner compositions,
  * beige outline frames and angular dividers derived from the corporate
  * letterhead identity (deep green x cream x beige).
  *

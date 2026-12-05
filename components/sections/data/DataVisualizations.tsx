@@ -153,7 +153,7 @@ export function DataVisualizations() {
           ))}
         </div>
         <p className="font-label-sm text-label-sm text-[11px] text-outline text-center mt-space-lg">
-          Illustrative visualizations — not actual FreelancersBix client data
+          Illustrative visualizations — not actual Northbridge Research client data
         </p>
       </div>
     </section>

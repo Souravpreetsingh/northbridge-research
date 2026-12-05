@@ -12,6 +12,7 @@ export function IntroSection() {
           title="Professional support built around expertise, research and results."
           className="flex flex-col gap-space-xs"
           titleClassName="max-w-3xl"
+          animation="words"
         />
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-space-2xl items-center pt-space-md">
@@ -42,7 +43,7 @@ export function IntroSection() {
                 href="/about"
                 className="group inline-flex items-center gap-space-xs font-label-lg text-label-lg text-primary font-semibold hover:text-signal-green transition-colors"
               >
-                <span>Discover FreelancersBix</span>
+                <span>Discover Northbridge Research</span>
                 <MaterialIcon
                   name="arrow_forward"
                   className="text-[18px] transform group-hover:translate-x-1.5 transition-transform duration-200"

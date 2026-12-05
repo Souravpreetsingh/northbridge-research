@@ -13,7 +13,7 @@ import { pageMetadata } from "@/lib/design/seo";
 
 export const metadata: Metadata = pageMetadata("/services", "Services", {
   description:
-    "From academic research and business consulting to foreign accounting, data analysis and digital support, FreelancersBix provides structured professional services designed around your exact operational goals.",
+    "From academic research and business consulting to foreign accounting, data analysis and digital support, Northbridge Research provides structured professional services designed around your exact operational goals.",
 });
 
 export default function ServicesPage() {

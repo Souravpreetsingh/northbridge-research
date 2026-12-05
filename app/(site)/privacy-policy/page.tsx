@@ -4,9 +4,9 @@ import { pageMetadata } from "@/lib/design/seo";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = pageMetadata("/privacy-policy", undefined, {
-  title: { absolute: "Privacy Policy — FreelancersBix" },
+  title: { absolute: "Privacy Policy — Northbridge Research" },
   description:
-    "How FreelancersBix collects, uses and protects personal information across the website and client engagements, including your privacy rights.",
+    "How Northbridge Research collects, uses and protects personal information across the website and client engagements, including your privacy rights.",
 });
 
 export default function PrivacyPolicyPage() {

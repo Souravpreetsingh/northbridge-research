@@ -3,7 +3,7 @@ import type { QuoteRequest } from "@/lib/validation/quote";
 import { SITE } from "@/lib/design/site";
 
 const RESEND_API_URL = "https://api.resend.com/emails";
-const DEFAULT_FROM = "FreelancersBix <onboarding@resend.dev>";
+const DEFAULT_FROM = "Northbridge Research <onboarding@resend.dev>";
 
 function envValue(name: string): string {
   return process.env[name]?.trim() ?? "";
@@ -106,12 +106,12 @@ export async function notifyNewQuote(input: { reference: string; request: QuoteR
 
 const STATUS_EMAILS: Record<string, { subject: (reference: string) => string; message: string; nextStep: string }> = {
   IN_REVIEW: {
-    subject: (reference) => `Your FreelancersBix quote ${reference} was accepted`,
+    subject: (reference) => `Your Northbridge Research quote ${reference} was accepted`,
     message: "Good news — we have accepted your quote request and moved it forward for further review.",
     nextStep: "We will follow up using the contact details you provided.",
   },
   CANCELLED: {
-    subject: (reference) => `Update on your FreelancersBix quote ${reference}`,
+    subject: (reference) => `Update on your Northbridge Research quote ${reference}`,
     message: "Thank you for your patience. We are not able to take this quote request forward at this time.",
     nextStep: "You are welcome to contact us again with a revised brief in the future.",
   },

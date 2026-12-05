@@ -62,9 +62,9 @@ export function DigitalIntro() {
               and uninterrupted attention.
             </p>
             <p className="font-body-md text-body-md text-on-surface-variant leading-relaxed">
-              FreelancersBix provides structured digital and administrative backing designed to eliminate operational
-              bottlenecks. By applying systematic data structures, standardized templates, and documented review cycles,
-              we turn fragmented inputs into orderly, reliable outputs.
+              Northbridge Research provides structured digital and administrative backing designed to eliminate
+              operational bottlenecks. By applying systematic data structures, standardized templates, and documented
+              review cycles, we turn fragmented inputs into orderly, reliable outputs.
             </p>
           </div>
           <div className="lg:col-span-6 bg-surface-container-low p-space-xl rounded-xl">

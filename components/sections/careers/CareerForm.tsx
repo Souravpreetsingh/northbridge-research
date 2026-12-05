@@ -74,8 +74,8 @@ export function CareerForm() {
             Tell us where your expertise can make a difference.
           </h2>
           <p className="font-body-md text-body-md text-on-surface-variant">
-            If you believe your skills could contribute to FreelancersBix, submit your profile for ongoing and future
-            global opportunities.
+            If you believe your skills could contribute to Northbridge Research, submit your profile for ongoing and
+            future global opportunities.
           </p>
         </div>
         <form className="flex flex-col gap-space-lg" id="talent-form" onSubmit={(event) => void onSubmit(event)}>

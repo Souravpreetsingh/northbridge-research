@@ -37,7 +37,7 @@ const FAQS: { question: string; answer: string }[] = [
     answer: `Yes. You can email us at ${SITE.email} or call ${SITE.phone} to request an introductory 15-minute briefing call with an engagement coordinator.`,
   },
   {
-    question: "Can I contact FreelancersBix for general questions?",
+    question: "Can I contact Northbridge Research for general questions?",
     answer:
       "Yes. Our general enquiry desk handles partnership queries, institutional vendor reviews, and career applications every business day.",
   },

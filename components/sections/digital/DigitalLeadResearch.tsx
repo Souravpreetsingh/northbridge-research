@@ -73,9 +73,9 @@ export function DigitalLeadResearch() {
           </table>
           <div className="mt-space-md p-space-sm bg-surface-container rounded-lg">
             <p className="text-[11px] text-on-surface-variant italic">
-              <strong>Disclaimer:</strong> Illustrative lead-research structure. FreelancersBix focuses strictly on
-              compiling publicly accessible, verified business information in compliance with ethical search standards
-              and applicable privacy frameworks.
+              <strong>Disclaimer:</strong> Illustrative lead-research structure. Northbridge Research focuses strictly
+              on compiling publicly accessible, verified business information in compliance with ethical search
+              standards and applicable privacy frameworks.
             </p>
           </div>
         </div>

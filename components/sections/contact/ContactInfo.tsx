@@ -86,7 +86,7 @@ export function ContactInfo() {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
         <div className="lg:col-span-5 flex flex-col">
           <span className="font-label-md text-label-md text-signal-green uppercase tracking-widest font-semibold mb-space-sm">
-            Contact FreelancersBix
+            Contact Northbridge Research
           </span>
           <h2 className="font-headline-lg text-headline-lg-mobile md:text-headline-lg uppercase text-primary tracking-tight leading-tight mb-space-md">
             We are ready to hear your brief.

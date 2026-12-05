@@ -1,7 +1,7 @@
 import type { Config } from "tailwindcss";
 
 /**
- * FreelancersBix design tokens — deep green x cream x charcoal brand theme.
+ * Northbridge Research design tokens — deep green x cream x charcoal brand theme.
  *
  * Spacing, fontSize and radius scales are carried over from the approved
  * Stitch export; colors and typography are re-themed to the brand palette
@@ -15,7 +15,7 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        // FreelancersBix brand system — deep green x cream x charcoal.
+        // Northbridge Research brand system — deep green x cream x charcoal.
         surface: "#FBF8F1",
         "surface-dim": "#F2ECDF",
         "surface-bright": "#FFFFFF",

@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useLayoutEffect, useRef, type ReactNode } from "react";
+import { useEffect, useLayoutEffect, useRef } from "react";
+import { ReactNode } from "react";
 
 const useIsomorphicLayoutEffect = typeof window !== "undefined" ? useLayoutEffect : useEffect;
 
@@ -15,36 +16,13 @@ interface RevealProps {
   stagger?: boolean;
 }
 
-let fbxObserver: IntersectionObserver | null = null;
-
-function getObserver(): IntersectionObserver | null {
-  if (typeof IntersectionObserver === "undefined") return null;
-  if (fbxObserver) return fbxObserver;
-  fbxObserver = new IntersectionObserver(
-    (entries) => {
-      for (const entry of entries) {
-        if (!entry.isIntersecting) continue;
-        entry.target.classList.add("is-visible");
-        fbxObserver?.unobserve(entry.target);
-      }
-    },
-    { threshold: 0.15, rootMargin: "0px 0px -8% 0px" },
-  );
-  return fbxObserver;
-}
-
 /**
- * Scroll-reveal wrapper. Hides nothing on the server (no-JS safe): the
- * hidden classes are added client-side right before first paint, so
- * pre-hydration markup is always fully readable. Every element — including
- * ones already in the viewport on load — animates once: the observer's
- * callback fires asynchronously after the hidden state has painted, so the
- * transition is always visible rather than resolving instantly.
+ * Scroll-reveal wrapper.
  *
- * Reduced motion: the same classes are applied, but the reduced-motion
- * stylesheet converts the reveal into a short opacity-only fade (no
- * translate/scale, no stagger waits), so content is still gentle and
- * accessible.
+ * The IntersectionObserver stays active permanently.
+ * - On entry: adds `is-visible` class (triggers animation)
+ * - On exit:  removes `is-visible` class (allows re-animation)
+ * This means every time the element scrolls into view it re-animates.
  */
 export function Reveal({ children, className, variant = "up", delay = 0, stagger = false }: RevealProps) {
   const ref = useRef<HTMLDivElement>(null);
@@ -52,24 +30,32 @@ export function Reveal({ children, className, variant = "up", delay = 0, stagger
   useIsomorphicLayoutEffect(() => {
     const el = ref.current;
     if (!el) return;
-    const observer = getObserver();
-    if (!observer) return;
 
-    el.classList.add("fbx-reveal");
-    if (variant === "scale") el.classList.add("fbx-reveal-scale");
-    if (delay > 0) el.style.setProperty("--fbx-delay", `${delay}s`);
-    if (stagger) el.setAttribute("data-fbx-stagger", variant === "scale" ? "scale" : "true");
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) {
+            el.classList.add("is-visible");
+          } else {
+            el.classList.remove("is-visible");
+          }
+        }
+      },
+      { threshold: 0.15, rootMargin: "0px 0px -8% 0px" },
+    );
 
-    observer.observe(el);
-    return () => {
-      observer.unobserve(el);
-      el.classList.remove("fbx-reveal", "fbx-reveal-scale", "is-visible");
-      el.removeAttribute("data-fbx-stagger");
-    };
-  }, [variant, delay, stagger]);
+    if (el) observer.observe(el);
+
+    // Clean up on unmount
+    return () => observer.disconnect();
+  }, []);
+
+  const fbxVariant = variant === "scale" ? "fbx-reveal-scale" : "";
+  const fxClass = className !== undefined ? `fbx-reveal ${className}` : "fbx-reveal";
+  const finalClass = variant === "scale" ? `${fxClass} fbx-reveal-scale` : fxClass;
 
   return (
-    <div ref={ref} className={className}>
+    <div ref={ref} className={finalClass} aria-hidden={true}>
       {children}
     </div>
   );

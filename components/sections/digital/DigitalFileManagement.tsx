@@ -32,7 +32,7 @@ export function DigitalFileManagement() {
               Make information easier to find and maintain.
             </h2>
             <p className="font-body-md text-body-md text-on-surface-variant leading-relaxed">
-              Disorganized cloud storage drains team hours. FreelancersBix designs logical folder hierarchies,
+              Disorganized cloud storage drains team hours. Northbridge Research designs logical folder hierarchies,
               establishes standard version control syntax (v1.0, Final_Audit_Approved), and archives historical
               artifacts systematically.
             </p>

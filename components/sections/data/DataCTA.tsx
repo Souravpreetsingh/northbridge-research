@@ -38,7 +38,7 @@ export function DataCTA() {
           </Link>
         </div>
         <span className="font-label-sm text-label-sm text-outline tracking-wider uppercase mt-space-md">
-          FreelancersBix • Global Professional Services • Confidential &amp; Verified
+          Northbridge Research • Global Professional Services • Confidential &amp; Verified
         </span>
       </div>
     </section>

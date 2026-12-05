@@ -182,7 +182,7 @@ export function ContactMessage() {
               <label className="flex items-start gap-space-sm font-body-sm text-body-sm text-on-surface-variant">
                 <input className="mt-1 h-4 w-4 accent-[#0D5F40]" name="consent" required type="checkbox" />
                 <span>
-                  I agree to the privacy policy and consent to FreelancersBix using my details to respond to this
+                  I agree to the privacy policy and consent to Northbridge Research using my details to respond to this
                   message. <span className="text-signal-green">*</span>
                 </span>
               </label>

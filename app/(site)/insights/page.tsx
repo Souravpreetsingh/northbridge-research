@@ -5,7 +5,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = pageMetadata("/insights", "Insights Knowledge Hub", {
   description:
-    "Guides, analysis and practical insights on research, business support, accounting, data and digital operations from the FreelancersBix team.",
+    "Guides, analysis and practical insights on research, business support, accounting, data and digital operations from the Northbridge Research team.",
 });
 
 export default function InsightsPage() {

@@ -19,7 +19,7 @@ const items = [
   },
   {
     q: "Do you guarantee specific grades, examination scores, or journal publication?",
-    a: "No. FreelancersBix does not make fabricated guarantees regarding grades, degree awards, or journal acceptance. Evaluation is entirely at the discretion of your university professors, review boards, and journal editors. We guarantee professional, rigorous, and citation-compliant research assistance.",
+    a: "No. Northbridge Research does not make fabricated guarantees regarding grades, degree awards, or journal acceptance. Evaluation is entirely at the discretion of your university professors, review boards, and journal editors. We guarantee professional, rigorous, and citation-compliant research assistance.",
   },
   {
     q: "How do you maintain project confidentiality and intellectual property?",

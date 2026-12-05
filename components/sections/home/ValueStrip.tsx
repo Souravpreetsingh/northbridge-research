@@ -10,25 +10,50 @@ const VALUE_ITEMS: { icon: IconName; title: string; description: string }[] = [
   { icon: "public", title: "Global Support", description: "Cross-timezone assistance" },
 ];
 
+/** One value card. Fixed width so the marquee track measures predictably. */
+function ValueCard({ item }: { item: (typeof VALUE_ITEMS)[number] }) {
+  return (
+    <div className="flex w-[264px] shrink-0 items-center gap-space-sm rounded-lg border border-outline-variant/50 bg-surface-bright p-space-sm transition-shadow hover:shadow-md">
+      <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-surface-bright text-signal-green">
+        <MaterialIcon name={item.icon} className="text-[22px]" />
+      </div>
+      <div className="flex min-w-0 flex-col">
+        <span className="truncate font-label-md text-label-md font-bold text-primary">{item.title}</span>
+        <span className="truncate font-body-sm text-[12px] text-on-surface-variant">{item.description}</span>
+      </div>
+    </div>
+  );
+}
+
 export function ValueStrip() {
   return (
-    <section className="relative w-full overflow-hidden bg-surface-container-highest py-space-xl px-margin-mobile md:px-margin border-y border-outline-variant/40">
+    <section className="fbx-marquee relative w-full overflow-hidden border-y border-outline-variant/40 bg-surface-container-highest py-space-xl">
       <LinePattern pattern="diagonal" className="opacity-40" />
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-space-md relative z-10">
-        {VALUE_ITEMS.map((item) => (
-          <div
-            key={item.title}
-            className="flex items-center gap-space-sm p-space-sm rounded-lg bg-surface-bright border border-outline-variant/50 hover:shadow-md transition-all"
-          >
-            <div className="w-10 h-10 rounded-lg bg-surface-bright flex items-center justify-center flex-shrink-0 text-signal-green">
-              <MaterialIcon name={item.icon} className="text-[22px]" />
+
+      {/* Soft edges so cards dissolve instead of clipping mid-shape. */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-y-0 left-0 z-20 w-16 bg-gradient-to-r from-surface-container-highest to-transparent md:w-28"
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-y-0 right-0 z-20 w-16 bg-gradient-to-l from-surface-container-highest to-transparent md:w-28"
+      />
+
+      <div className="relative z-10">
+        <div className="fbx-marquee-track">
+          {[0, 1].map((copy) => (
+            <div
+              key={copy}
+              aria-hidden={copy === 1 ? true : undefined}
+              className="flex shrink-0 gap-space-md pr-space-md"
+            >
+              {VALUE_ITEMS.map((item) => (
+                <ValueCard key={`${copy}-${item.title}`} item={item} />
+              ))}
             </div>
-            <div className="flex flex-col min-w-0">
-              <span className="font-label-md text-label-md text-primary font-bold truncate">{item.title}</span>
-              <span className="font-body-sm text-[12px] text-on-surface-variant truncate">{item.description}</span>
-            </div>
-          </div>
-        ))}
+          ))}
+        </div>
       </div>
     </section>
   );

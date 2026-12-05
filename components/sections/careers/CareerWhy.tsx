@@ -46,7 +46,7 @@ export function CareerWhy() {
       <div className="max-w-7xl mx-auto flex flex-col gap-space-2xl">
         <div className="flex flex-col gap-space-xs max-w-2xl">
           <span className="font-label-sm text-label-sm uppercase tracking-widest text-signal-green font-bold">
-            Why FreelancersBix
+            Why Northbridge Research
           </span>
           <h2 className="font-headline-lg text-headline-lg-mobile md:text-headline-lg uppercase tracking-tight text-primary">
             Bring your expertise to work that matters.

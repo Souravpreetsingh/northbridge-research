@@ -76,6 +76,7 @@ export function AboutDisciplines() {
         <SectionHeading
           eyebrow="What We Do"
           title="Multiple disciplines. One professional support ecosystem."
+          animation="fade"
           className="flex flex-col gap-space-xs"
           eyebrowBold={false}
         />
@@ -144,6 +145,7 @@ export function AboutCohorts() {
         <SectionHeading
           eyebrow="Who We Serve"
           title="Built around the needs of modern clients."
+          animation="fade"
           className="flex flex-col gap-space-xs"
           eyebrowBold={false}
         />

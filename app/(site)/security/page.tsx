@@ -5,7 +5,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = pageMetadata("/security", "Security", {
   description:
-    "How FreelancersBix protects client data and materials — confidentiality controls, secure handling and responsible information practices across every engagement.",
+    "How Northbridge Research protects client data and materials — confidentiality controls, secure handling and responsible information practices across every engagement.",
 });
 
 export default function SecurityPage() {

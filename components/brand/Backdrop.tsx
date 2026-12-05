@@ -2,7 +2,7 @@ import type { CSSProperties } from "react";
 import { cn } from "@/lib/utils/cn";
 
 /**
- * FreelancersBix background architecture system — structured line patterns,
+ * Northbridge Research background architecture system — structured line patterns,
  * diagonal line groups, green edge strips and angled green blocks derived
  * from the corporate letterhead identity (deep green x cream x beige).
  *

@@ -15,10 +15,10 @@ export function AcademicIntegrity() {
             Built around responsible academic support.
           </h2>
           <p className="font-body-md text-body-md text-on-surface-variant mb-space-sm leading-relaxed">
-            FreelancersBix provides research, educational, editing, and analytical support. Clients remain responsible
-            for following the academic integrity policies and submission requirements of their respective universities
-            or institutions. We do not guarantee grades, academic admissions, journal publication, examination outcomes,
-            or official institutional approvals.
+            Northbridge Research provides research, educational, editing, and analytical support. Clients remain
+            responsible for following the academic integrity policies and submission requirements of their respective
+            universities or institutions. We do not guarantee grades, academic admissions, journal publication,
+            examination outcomes, or official institutional approvals.
           </p>
           <p className="font-label-sm text-label-sm text-on-surface-variant">
             Our service acts as an advisory and editorial catalyst designed to help researchers organize, articulate,

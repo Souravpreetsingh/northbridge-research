@@ -2,7 +2,7 @@
   "name": "freelancersbix",
   "version": "0.1.0",
   "private": true,
-  "description": "FreelancersBix corporate website — Next.js production implementation of the approved Stitch design.",
+  "description": "Northbridge Research corporate website — Next.js production implementation of the approved Stitch design.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

@@ -9,20 +9,20 @@ import { SITE } from "@/lib/design/site";
 
 export const metadata: Metadata = pageMetadata("/faq", "FAQ & Client Information Hub", {
   description:
-    "Answers to common questions about FreelancersBix services, how engagements are scoped, data handling and how to get in touch with the team.",
+    "Answers to common questions about Northbridge Research services, how engagements are scoped, data handling and how to get in touch with the team.",
 });
 
 const GENERAL_FAQS: { q: string; a: string }[] = [
   {
-    q: "What is FreelancersBix?",
+    q: "What is Northbridge Research?",
     a: SITE.about,
   },
   {
-    q: "Who does FreelancersBix work with?",
+    q: "Who does Northbridge Research work with?",
     a: `${SITE.description} We support clients worldwide across research, business, accounting, data and digital operations.`,
   },
   {
-    q: "How can I contact FreelancersBix?",
+    q: "How can I contact Northbridge Research?",
     a: `You can email us at ${SITE.email} or call ${SITE.phone}. You can also share your project objectives through the contact form or the Get a Quote flow, and our team will respond with the next steps.`,
   },
 ];

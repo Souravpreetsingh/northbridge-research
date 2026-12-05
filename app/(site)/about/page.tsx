@@ -8,7 +8,7 @@ import { AboutCTA, AboutPhilosophy, AboutQuality } from "@/components/sections/a
 import { pageMetadata } from "@/lib/design/seo";
 import { SITE } from "@/lib/design/site";
 
-export const metadata: Metadata = pageMetadata("/about", "About FreelancersBix", {
+export const metadata: Metadata = pageMetadata("/about", "About Northbridge Research", {
   description: SITE.aboutExcerpt,
 });
 
