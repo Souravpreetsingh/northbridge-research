@@ -137,6 +137,8 @@ export interface ChinchillaRindProps {
   /** Strength of every pointer response (lean, comb, ruffle, press spin). */
   hover?: number;
   speed?: number;
+  /** Whether to pause automatic and pointer motion for reduced-motion preferences. */
+  respectReducedMotion?: boolean;
   advanced?: Partial<Advanced>;
   style?: React.CSSProperties;
 }
@@ -797,6 +799,7 @@ export default function ChinchillaRind(rawProps: ChinchillaRindProps) {
     furDensity = 60,
     baseColor = "#0074FF",
     color = "#F2F2F2",
+    respectReducedMotion = true,
     placement,
     speed = 50,
     style,
@@ -861,7 +864,7 @@ export default function ChinchillaRind(rawProps: ChinchillaRindProps) {
 
     const target = RenderTarget.current();
     const isStatic = target === RenderTarget.thumbnail || target === RenderTarget.export;
-    const mq = window.matchMedia ? window.matchMedia("(prefers-reduced-motion: reduce)") : null;
+    const mq = respectReducedMotion && window.matchMedia ? window.matchMedia("(prefers-reduced-motion: reduce)") : null;
     let reduced = !!mq?.matches;
 
     // ── GL resources (rebuilt after a context loss) ──

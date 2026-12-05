@@ -90,6 +90,7 @@ export function HeroSection() {
               baseColor="#7D7D7D"
               color="#F2F2F2"
               coreLook={{ show: true, color: "#167A52", glow: 70 }}
+              respectReducedMotion={false}
               size={1200}
               style={{ width: "100%", height: "100%" }}
             />
